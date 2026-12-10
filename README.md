@@ -1,12 +1,12 @@
 # Kalshi Crypto Markets — Market Data
 
-Market data for **Kalshi** crypto markets (15-minute and hourly series), collected
+Market data for **Kalshi** crypto 15-minute Up/Down markets, collected
 24/7 directly from Kalshi's own feeds: the order book over WebSocket, the trade tape,
 the market list with settlement labels, and the CF Benchmarks indexes the markets
 settle on. This repository hosts a **free sample**; the full dataset is sold on
 [outcometick.com](https://outcometick.com/kalshi-data).
 
-本仓库提供 **Kalshi** 加密市场（15 分钟与小时系列）数据的**免费样本**：WebSocket 盘口、
+本仓库提供 **Kalshi** 加密 15 分钟涨跌市场数据的**免费样本**：WebSocket 盘口、
 成交、带结算标签的市场表，以及这些市场结算所用的 CF Benchmarks 指数。完整数据集在
 [outcometick.com](https://outcometick.com/zh/kalshi-data) 出售。
 
@@ -20,46 +20,40 @@ settle on. This repository hosts a **free sample**; the full dataset is sold on
 ## Sample / 样本
 
 **[Download the sample bundle](https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz)**
-— taken from the UTC day **2026-12-09**.
+— one real, unmodified UTC day (**2026-12-09**) of the BTC 15-minute series (`KXBTC15M`):
+the full order book, the trade tape, the BRTI settlement index, the day's
+market/settlement table and the gaps file.
+
+| file (inside the bundle) | rows | what |
+|---|---|---|
+| `data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-09.jsonl.gz` | 93,414,854 | order book over WebSocket: snapshot per market, then every delta, unthrottled |
+| `data/kalshi/trades/KXBTC15M/KXBTC15M-kalshi-trades-2026-12-09.jsonl.gz` | 5,744,117 | every trade |
+| `data/kalshi/index/BRTI/BRTI-kalshi-index-2026-12-09.jsonl.gz` | 86,371 | CF Benchmarks BRTI, the index BTC markets settle on |
+| `data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz` | 66,164 | every crypto market live that day, with strike, result and settlement value |
+| `data/kalshi/gaps/kalshi-ws-gaps-2026-12-09.jsonl.gz` | 14 | every stretch of a stream not received that day |
+
+一个真实、未改动的 UTC 日（**2026-12-09**）的 BTC 15 分钟系列（`KXBTC15M`）：完整盘口、
+成交、BRTI 结算指数、当天市场/结算表和断档文件。
+
+> **The data is in the Release, not in the git tree.** Clicking *Code → Download
+> ZIP* gets you the documentation and nothing else. This is deliberate: a
+> half-populated archive would look valid and give wrong answers, so the
+> repository ships either the whole day or none of it.
+>
+> **数据在 Release 里，不在 git 仓库里。** 点 *Code → Download ZIP* 只会拿到文档。
+> 这是有意的：残缺的归档看起来正常却会给出错误结果，所以要么给完整一天，要么不给。
 
 ```bash
 curl -L https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz | tar xz
 ```
 
 It unpacks to `kalshi-data-samples/`, laid out exactly like the paid archive
-(`data/kalshi/{orderbook,trades,index,markets,gaps}/…`), plus `manifest.json`.
+(`data/kalshi/{orderbook,trades,index,markets,gaps}/…`). Every file is byte-identical
+to the paid archive's; `manifest.json` gives each file's row count, time range and
+SHA-256, so a sample verifies against a delivered bundle byte for byte.
 
-### This sample is NOT a complete day / 本样本不是完整的一天
-
-A full day of the order book is too large for a sample (the BTC 15-minute book alone is
-about 1.6 GB compressed per day), so:
-
-| dataset | in the sample | complete? |
-|---|---|---|
-| `orderbook` | KXBTC15M and KXETH15M only, **the first 2 hours of the day** (`recv_ms` in [2026-12-09T00:00:00Z, 2026-12-09T02:00:00Z)), a contiguous prefix of the paid file | **no — truncated** |
-| `markets` | markets of the 33 sold series only | **no — filtered** |
-| `trades` | every sold series that traded that day (22 files), whole day | yes, byte-identical |
-| `index` | the settlement indexes of the 7 sold assets (BTC ETH SOL XRP DOGE BNB HYPE), whole day | yes, byte-identical |
-| `gaps` | every recorded stretch of a stream not received, whole day | yes, byte-identical |
-
-盘口全天太大（仅 BTC 15 分钟盘一天压缩后约 1.6 GB），所以盘口只含 KXBTC15M 和 KXETH15M、
-**当天 UTC 00:00 起连续的前 2 小时**；市场表只保留在售的 33 个系列；
-成交、指数、断档文件是整天、与付费归档逐字节相同。
-
-`manifest.json` says, for every file, whether it is complete, its row count, the time range
-it covers, and its SHA-256. For the truncated and filtered files it also gives the
-row count, size and SHA-256 of the full paid file they were cut from; their lines are
-byte-identical to that file, only rows are removed. In the paid archive every file is
-the whole UTC day.
-
-`manifest.json` 逐个文件写明是否完整、行数、时间范围和 SHA-256；截断/过滤的文件另附其
-来源（付费完整文件）的行数、大小与 SHA-256——每一行与来源逐字节相同，只是删去了行。付费
-归档里每个文件都是完整的 UTC 一天。
-
-> **The data is in the Release, not in the git tree.** *Code → Download ZIP* gets you the
-> documentation only.
->
-> **数据在 Release 里，不在 git 仓库里。** 点 *Code → Download ZIP* 只能拿到文档。
+解压得到 `kalshi-data-samples/`，目录结构与付费归档完全一致；每个文件都与付费归档逐字节
+相同，`manifest.json` 写明每个文件的行数、时间范围和 SHA-256。
 
 ### Verify / 校验
 

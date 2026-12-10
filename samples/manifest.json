@@ -1,88 +1,12 @@
 {
   "venue": "kalshi",
   "date": "2026-12-09",
-  "note": "free sample from the UTC day 2026-12-09. NOT a complete day: the order book is cut to its first 2 hours and covers KXBTC15M and KXETH15M only; the markets file is filtered to the sold series. Every other file is the whole day, byte-identical to the paid archive. Each file below says whether it is complete.",
-  "soldSeries": [
-    "KXBTC15M",
-    "KXETH15M",
-    "KXSOL15M",
-    "KXXRP15M",
-    "KXDOGE15M",
-    "KXBNB15M",
-    "KXHYPE15M",
-    "KXADA15M",
-    "KXBCH15M",
-    "KXNEAR15M",
-    "KXTON15M",
-    "KXBTC",
-    "KXBTCD",
-    "KXETH",
-    "KXETHD",
-    "KXSOL",
-    "KXSOLD",
-    "KXSOLE",
-    "KXXRP",
-    "KXXRPD",
-    "KXRIPPLE",
-    "KXDOGE",
-    "KXDOGED",
-    "KXBNB",
-    "KXBNBD",
-    "KXHYPE",
-    "KXHYPED",
-    "KXNEAR",
-    "KXNEARD",
-    "KXNEARH",
-    "KXTON",
-    "KXTOND",
-    "KXTONH"
+  "note": "free sample: one real unmodified UTC day (2026-12-09) of the Kalshi KXBTC15M series, laid out exactly as the paid archive is; every file is byte-identical to the paid archive file",
+  "series": [
+    "KXBTC15M"
   ],
   "indexes": {
-    "BTC": "BRTI",
-    "ETH": "ETHUSD_RTI",
-    "SOL": "SOLUSD_RTI",
-    "XRP": "XRPUSD_RTI",
-    "DOGE": "DOGEUSD_RTI",
-    "BNB": "BNBUSD_RTI",
-    "HYPE": "HYPEUSD_RTI"
-  },
-  "orderbook": {
-    "series": [
-      "KXBTC15M",
-      "KXETH15M"
-    ],
-    "from": "2026-12-09T00:00:00.000Z",
-    "toExclusive": "2026-12-09T02:00:00.000Z",
-    "timeField": "recv_ms"
-  },
-  "sourceManifest": {
-    "key": "kalshi/manifests/1f17338ceff5b82a2fc3035867c8293050b9fac6fecd51d0a24d2b5e45398e97.json",
-    "generatedAt": "2026-12-10T06:17:56.387Z",
-    "counts": {
-      "orderbook": 211700613,
-      "index": 1986533,
-      "trades": 19327856,
-      "tradesUntracked": 10050833,
-      "markets": 66164,
-      "marketsUntracked": 0,
-      "gaps": 14,
-      "marketGaps": 0,
-      "indexIdGaps": 0
-    },
-    "gapCoverage": {
-      "discovery": {
-        "gapMs": 1288817,
-        "gaps": 2
-      },
-      "index": {
-        "gapMs": 18275,
-        "gaps": 7
-      },
-      "book": {
-        "gapMs": 610389,
-        "gaps": 5
-      }
-    }
+    "BTC": "BRTI"
   },
   "files": [
     {
@@ -90,19 +14,6 @@
       "rows": 14,
       "bytes": 324,
       "sha256": "bd27848584892b616062c7af45cd8c815cc4793cc5e8048301e2a68670c185b7",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/index/BNBUSD_RTI/BNBUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 4521676,
-      "sha256": "a96d9922bd28268ea09a9587643b44da4ccaeeb5e9c6b49f0bc51cd25ad30f5e",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400138,
-      "lastMs": 1796860799066,
-      "first": "2026-12-09T00:00:00.138Z",
-      "last": "2026-12-09T23:59:59.066Z",
       "complete": true,
       "note": "byte-identical to the paid archive file for this day"
     },
@@ -120,168 +31,23 @@
       "note": "byte-identical to the paid archive file for this day"
     },
     {
-      "path": "data/kalshi/index/DOGEUSD_RTI/DOGEUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 4255957,
-      "sha256": "475299bdcb9d75ab6f477cb6cc5c223d13f064b34291e734f78af7af76dc095a",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400329,
-      "lastMs": 1796860799084,
-      "first": "2026-12-09T00:00:00.329Z",
-      "last": "2026-12-09T23:59:59.084Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/index/ETHUSD_RTI/ETHUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 4448272,
-      "sha256": "5cafe37a8e634432c52b3f02b1e28a9526ad714324b90f1770310aad757d46e5",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400299,
-      "lastMs": 1796860799094,
-      "first": "2026-12-09T00:00:00.299Z",
-      "last": "2026-12-09T23:59:59.094Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/index/HYPEUSD_RTI/HYPEUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 4595690,
-      "sha256": "69d5790d464e3e0744acb3d89ec4a8fc4ef01402efaeb96bf4314aa6ce1a6154",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400268,
-      "lastMs": 1796860799058,
-      "first": "2026-12-09T00:00:00.268Z",
-      "last": "2026-12-09T23:59:59.058Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/index/SOLUSD_RTI/SOLUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 3938884,
-      "sha256": "edd94bba87c080569c95ba74451d9f9b1f82a96bc4b27d1cd708b6720ba1f94d",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400293,
-      "lastMs": 1796860799060,
-      "first": "2026-12-09T00:00:00.293Z",
-      "last": "2026-12-09T23:59:59.060Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/index/XRPUSD_RTI/XRPUSD_RTI-kalshi-index-2026-12-09.jsonl.gz",
-      "rows": 86371,
-      "bytes": 4332419,
-      "sha256": "17aca63b30a766f8366b88e7f66ec4e9738c80a456a0c35cc06034ee7bf1f20a",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400228,
-      "lastMs": 1796860799095,
-      "first": "2026-12-09T00:00:00.228Z",
-      "last": "2026-12-09T23:59:59.095Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
       "path": "data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz",
-      "rows": 64332,
-      "bytes": 559980,
-      "sha256": "b785c4c912828a679bc9c9f887e016d085282c43dd3b6e98b70017ad0fff6876",
-      "complete": false,
-      "source": {
-        "rows": 66164,
-        "bytes": 555179,
-        "sha256": "7d3797cec058a2640f9904c0756159e793d2b1a7557484bcabc6034b7c5e0893"
-      },
-      "note": "FILTERED: only markets whose series_ticker is in the 33 sold series (64332 of 66164 rows; this day was exported before the series list existed). Lines are byte-identical to the paid file; other rows are removed."
+      "rows": 66164,
+      "bytes": 555179,
+      "sha256": "7d3797cec058a2640f9904c0756159e793d2b1a7557484bcabc6034b7c5e0893",
+      "complete": true,
+      "note": "byte-identical to the paid archive file for this day"
     },
     {
       "path": "data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-09.jsonl.gz",
-      "rows": 8255440,
-      "bytes": 176101938,
-      "sha256": "842a658f374a80540682e1c13b8a6e6469ac22d925b662d3ffc935ba8dfc8ee0",
+      "rows": 93414854,
+      "bytes": 1654555493,
+      "sha256": "5971797ec810aad040ba51dda2105e7e3b729311add266de1e3657898d5b4862",
       "timeField": "recv_ms",
       "firstMs": 1796774400001,
-      "lastMs": 1796781599978,
+      "lastMs": 1796860799976,
       "first": "2026-12-09T00:00:00.001Z",
-      "last": "2026-12-09T01:59:59.978Z",
-      "complete": false,
-      "source": {
-        "rows": 93414854,
-        "bytes": 1654555493,
-        "sha256": "5971797ec810aad040ba51dda2105e7e3b729311add266de1e3657898d5b4862"
-      },
-      "note": "TRUNCATED: only rows with recv_ms in [2026-12-09T00:00:00.000Z, 2026-12-09T02:00:00.000Z) — the first 2 hours of the day, a contiguous prefix of the paid file (8255440 of 93414854 rows). Lines are byte-identical to the paid file; only the rows after the cut are removed. No gap is recorded in this window (see the gaps file)."
-    },
-    {
-      "path": "data/kalshi/orderbook/KXETH15M/KXETH15M-kalshi-orderbook-2026-12-09.jsonl.gz",
-      "rows": 2460021,
-      "bytes": 60226280,
-      "sha256": "7ae2ec698e72356fc1818c15783ec16b05102596c1a2188798fafd3282cd30b6",
-      "timeField": "recv_ms",
-      "firstMs": 1796774400038,
-      "lastMs": 1796781599970,
-      "first": "2026-12-09T00:00:00.038Z",
-      "last": "2026-12-09T01:59:59.970Z",
-      "complete": false,
-      "source": {
-        "rows": 31543133,
-        "bytes": 657545392,
-        "sha256": "024f480dccd476274313caf8e7ae4bdeb9ea995754dc4fbf6a6935bb01af52f8"
-      },
-      "note": "TRUNCATED: only rows with recv_ms in [2026-12-09T00:00:00.000Z, 2026-12-09T02:00:00.000Z) — the first 2 hours of the day, a contiguous prefix of the paid file (2460021 of 31543133 rows). Lines are byte-identical to the paid file; only the rows after the cut are removed. No gap is recorded in this window (see the gaps file)."
-    },
-    {
-      "path": "data/kalshi/trades/KXBNB/KXBNB-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 905,
-      "bytes": 44972,
-      "sha256": "f8cbb43a1a303ef5a46a0fe66efd9da4e007db1ee87bf7b7e0a98f1f9aa335b6",
-      "timeField": "created_ms",
-      "firstMs": 1796774454336,
-      "lastMs": 1796860415654,
-      "first": "2026-12-09T00:00:54.336Z",
-      "last": "2026-12-09T23:53:35.654Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXBNB15M/KXBNB15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 151666,
-      "bytes": 5726218,
-      "sha256": "93a6fb6c5461569efbd9d8b9ae16ef05e250e12a2af44f89b62daa96de877885",
-      "timeField": "created_ms",
-      "firstMs": 1796774404145,
-      "lastMs": 1796860749552,
-      "first": "2026-12-09T00:00:04.145Z",
-      "last": "2026-12-09T23:59:09.552Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXBNBD/KXBNBD-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 3653,
-      "bytes": 168951,
-      "sha256": "c9cbbf03ce15f3d5d155bfacceb4c1fcc1eb9c81356584b367f1e9cf83bfa4f3",
-      "timeField": "created_ms",
-      "firstMs": 1796774436534,
-      "lastMs": 1796860500025,
-      "first": "2026-12-09T00:00:36.534Z",
-      "last": "2026-12-09T23:55:00.025Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXBTC/KXBTC-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 34967,
-      "bytes": 1499163,
-      "sha256": "315a48a801449e8c2f6d0df1abcd3ebfb354b085b54d46e7c7566702a0bfeb86",
-      "timeField": "created_ms",
-      "firstMs": 1796774412299,
-      "lastMs": 1796860797573,
-      "first": "2026-12-09T00:00:12.299Z",
-      "last": "2026-12-09T23:59:57.573Z",
+      "last": "2026-12-09T23:59:59.976Z",
       "complete": true,
       "note": "byte-identical to the paid archive file for this day"
     },
@@ -297,234 +63,13 @@
       "last": "2026-12-09T23:59:59.548Z",
       "complete": true,
       "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXBTCD/KXBTCD-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 686827,
-      "bytes": 27745052,
-      "sha256": "c6a1297081512a5fb5ff594cda5d7521c3ec5b7ed65926877210753806e7ac23",
-      "timeField": "created_ms",
-      "firstMs": 1796774401757,
-      "lastMs": 1796860799486,
-      "first": "2026-12-09T00:00:01.757Z",
-      "last": "2026-12-09T23:59:59.486Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXDOGE/KXDOGE-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 317,
-      "bytes": 16751,
-      "sha256": "1308199840daaea3cf3945ae64286b0e422b507b16a8f7820502aa82c4499e85",
-      "timeField": "created_ms",
-      "firstMs": 1796782660679,
-      "lastMs": 1796857694583,
-      "first": "2026-12-09T02:17:40.679Z",
-      "last": "2026-12-09T23:08:14.583Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXDOGE15M/KXDOGE15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 280114,
-      "bytes": 10040350,
-      "sha256": "e57a7ed7b93ab0cda2ce0794c75a6715d1c5df00c51f3d5f4d399d8f6a769cba",
-      "timeField": "created_ms",
-      "firstMs": 1796774404194,
-      "lastMs": 1796860792624,
-      "first": "2026-12-09T00:00:04.194Z",
-      "last": "2026-12-09T23:59:52.624Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXDOGED/KXDOGED-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 1181,
-      "bytes": 52794,
-      "sha256": "8ea7f56e634f9ca8b42e9a7d2ef8da0780f5c1246421e89c7c7301f3b83341a4",
-      "timeField": "created_ms",
-      "firstMs": 1796776516012,
-      "lastMs": 1796860268508,
-      "first": "2026-12-09T00:35:16.012Z",
-      "last": "2026-12-09T23:51:08.508Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXETH/KXETH-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 4155,
-      "bytes": 198300,
-      "sha256": "87c85dee6b6ad169974d02a24012dcc3405f9a132a275d8a1e74a65ec0f574ab",
-      "timeField": "created_ms",
-      "firstMs": 1796774482473,
-      "lastMs": 1796860791452,
-      "first": "2026-12-09T00:01:22.473Z",
-      "last": "2026-12-09T23:59:51.452Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXETH15M/KXETH15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 573018,
-      "bytes": 20235207,
-      "sha256": "47193f3d4147c4ae3ca4a6a60939ad10b0d33dc5548681c3493db34d19c63c0c",
-      "timeField": "created_ms",
-      "firstMs": 1796774401174,
-      "lastMs": 1796860790909,
-      "first": "2026-12-09T00:00:01.174Z",
-      "last": "2026-12-09T23:59:50.909Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXETHD/KXETHD-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 42652,
-      "bytes": 1935172,
-      "sha256": "9bbfa21ea3c208ac5ffdb410691501f6566e3bcc6613c93a128a3ea2487874f7",
-      "timeField": "created_ms",
-      "firstMs": 1796774406642,
-      "lastMs": 1796860796645,
-      "first": "2026-12-09T00:00:06.642Z",
-      "last": "2026-12-09T23:59:56.645Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXHYPE/KXHYPE-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 582,
-      "bytes": 28628,
-      "sha256": "158f2c072278fed4b16b38e6408b289c0224e82b4e2a7542e1fc50a875bd29a8",
-      "timeField": "created_ms",
-      "firstMs": 1796774470309,
-      "lastMs": 1796860601361,
-      "first": "2026-12-09T00:01:10.309Z",
-      "last": "2026-12-09T23:56:41.361Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXHYPE15M/KXHYPE15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 196399,
-      "bytes": 7264429,
-      "sha256": "5e0da339448543ac2ae7de94e6c020292b8ae1d7fdb14fe3b1447961e49eba42",
-      "timeField": "created_ms",
-      "firstMs": 1796774403282,
-      "lastMs": 1796860786283,
-      "first": "2026-12-09T00:00:03.282Z",
-      "last": "2026-12-09T23:59:46.283Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXHYPED/KXHYPED-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 3607,
-      "bytes": 171963,
-      "sha256": "4cd4a7c65448799ef2e32c8e6aa45b4ccda25bb625ab197945526dc101faac56",
-      "timeField": "created_ms",
-      "firstMs": 1796774436534,
-      "lastMs": 1796860758744,
-      "first": "2026-12-09T00:00:36.534Z",
-      "last": "2026-12-09T23:59:18.744Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXNEAR15M/KXNEAR15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 231568,
-      "bytes": 8146831,
-      "sha256": "b0ad4ba5794a52070a72fe36f11f2d7cde3353ba2ab40e0368dc7ea373d7dbab",
-      "timeField": "created_ms",
-      "firstMs": 1796774401488,
-      "lastMs": 1796860783767,
-      "first": "2026-12-09T00:00:01.488Z",
-      "last": "2026-12-09T23:59:43.767Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXSOL15M/KXSOL15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 435769,
-      "bytes": 15496555,
-      "sha256": "c9b9612a9f77ec5cf0e1962a17cdc574080e4109ec7b00a26db43e1365dd0395",
-      "timeField": "created_ms",
-      "firstMs": 1796774401355,
-      "lastMs": 1796860798655,
-      "first": "2026-12-09T00:00:01.355Z",
-      "last": "2026-12-09T23:59:58.655Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXSOLD/KXSOLD-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 14931,
-      "bytes": 693190,
-      "sha256": "39e867443da616c23a4c2eb15e7c9381ebc58e0ca156fa97db270c95ef68a41d",
-      "timeField": "created_ms",
-      "firstMs": 1796774433165,
-      "lastMs": 1796860740078,
-      "first": "2026-12-09T00:00:33.165Z",
-      "last": "2026-12-09T23:59:00.078Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXSOLE/KXSOLE-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 2850,
-      "bytes": 130112,
-      "sha256": "85d0dc4121ab5a56e07d364422f8cf651d2c04e3a8050d48509cbe73edfb1a70",
-      "timeField": "created_ms",
-      "firstMs": 1796774928857,
-      "lastMs": 1796860708609,
-      "first": "2026-12-09T00:08:48.857Z",
-      "last": "2026-12-09T23:58:28.609Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXXRP/KXXRP-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 1258,
-      "bytes": 59464,
-      "sha256": "bab1c32d417faa77dcf8569cd4fe61fd090f494373a80fea2139632d9879cc8e",
-      "timeField": "created_ms",
-      "firstMs": 1796774491404,
-      "lastMs": 1796860431713,
-      "first": "2026-12-09T00:01:31.404Z",
-      "last": "2026-12-09T23:53:51.713Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXXRP15M/KXXRP15M-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 469939,
-      "bytes": 16388357,
-      "sha256": "a1d4bdb7521f04a5c264107ea1270f621f066f990533c53a7d374fbfea70ac9f",
-      "timeField": "created_ms",
-      "firstMs": 1796774401225,
-      "lastMs": 1796860791570,
-      "first": "2026-12-09T00:00:01.225Z",
-      "last": "2026-12-09T23:59:51.570Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
-    },
-    {
-      "path": "data/kalshi/trades/KXXRPD/KXXRPD-kalshi-trades-2026-12-09.jsonl.gz",
-      "rows": 4261,
-      "bytes": 193429,
-      "sha256": "b522c3138ef4a3bf233fb991ed4d6a886cf69350d6c3604aa7c2ee79e0924759",
-      "timeField": "created_ms",
-      "firstMs": 1796774977321,
-      "lastMs": 1796860513803,
-      "first": "2026-12-09T00:09:37.321Z",
-      "last": "2026-12-09T23:55:13.803Z",
-      "complete": true,
-      "note": "byte-identical to the paid archive file for this day"
     }
   ],
   "bundle": {
     "name": "kalshi-data-samples.tar.gz",
     "topLevelDir": "kalshi-data-samples",
-    "bytes": 551676438,
-    "sha256": "e586b3c7345b96f94de58ecb666ea45454b5354726d0c3c7e81744caa87ee415",
+    "bytes": 1803814208,
+    "sha256": "6423d08ec9b73055840879b87aff0b0cb6a898866830b7315313b7131c8223aa",
     "url": "https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz"
   }
 }
