@@ -31,6 +31,19 @@
       "note": "byte-identical to the paid archive file for this day"
     },
     {
+      "path": "data/kalshi/klines/BRTI/1m/BRTI-kalshi-klines-1m-2026-12-09.csv.gz",
+      "rows": 1440,
+      "bytes": 24192,
+      "sha256": "323ea9454928514472f6ecca5281c9a2eacf50d1afd8a93e86d2cb499ec0e609",
+      "timeField": "ts_ms",
+      "firstMs": 1796774400000,
+      "lastMs": 1796860740000,
+      "first": "2026-12-09T00:00:00.000Z",
+      "last": "2026-12-09T23:59:00.000Z",
+      "complete": true,
+      "note": "byte-identical to the paid archive file for this day"
+    },
+    {
       "path": "data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz",
       "rows": 679,
       "bytes": 13516,
@@ -68,8 +81,8 @@
   "bundle": {
     "name": "kalshi-data-samples.tar.gz",
     "topLevelDir": "kalshi-data-samples",
-    "bytes": 1805546034,
-    "sha256": "a0db46f25d118611aee1997b68f952cf8fc06fe0eb6b43f5a8c01f153a77e6b4",
+    "bytes": 1805571296,
+    "sha256": "1c6613b8a41d287aa63d82a04ec585c160c136a9e39359ccf0dafffed6e76838",
     "url": "https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz"
   }
 }

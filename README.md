@@ -21,19 +21,20 @@ settle on. This repository hosts a **free sample**; the full dataset is sold on
 
 **[Download the sample bundle](https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz)**
 — one real, unmodified UTC day (**2026-12-09**) of the BTC 15-minute series (`KXBTC15M`):
-the full order book, the trade tape, the BRTI settlement index, the day's
-market/settlement table and the gaps file.
+the full order book, the trade tape, the BRTI settlement index with its 1-minute
+klines, the day's market/settlement table and the gaps file.
 
 | file (inside the bundle) | rows | what |
 |---|---|---|
 | `data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-09.jsonl.gz` | 93,414,854 | order book over WebSocket: snapshot per market, then every delta, unthrottled |
 | `data/kalshi/trades/KXBTC15M/KXBTC15M-kalshi-trades-2026-12-09.jsonl.gz` | 5,744,117 | every trade |
 | `data/kalshi/index/BRTI/BRTI-kalshi-index-2026-12-09.jsonl.gz` | 86,371 | CF Benchmarks BRTI, the index BTC markets settle on |
+| `data/kalshi/klines/BRTI/1m/BRTI-kalshi-klines-1m-2026-12-09.csv.gz` | 1,440 | 1-minute OHLC klines built from BRTI, with an update count (no volume) |
 | `data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz` | 679 | the day's markets of the 15-minute series on sale, with strike, result and settlement value |
 | `data/kalshi/gaps/kalshi-ws-gaps-2026-12-09.jsonl.gz` | 14 | every stretch of a stream not received that day |
 
 一个真实、未改动的 UTC 日（**2026-12-09**）的 BTC 15 分钟系列（`KXBTC15M`）：完整盘口、
-成交、BRTI 结算指数、当天市场/结算表和断档文件。
+成交、BRTI 结算指数及其 1 分钟 K 线、当天市场/结算表和断档文件。
 
 > **The data is in the Release, not in the git tree.** Clicking *Code → Download
 > ZIP* gets you the documentation and nothing else. This is deliberate: a
@@ -48,7 +49,7 @@ curl -L https://github.com/outcometick/kalshi-data-samples/releases/latest/downl
 ```
 
 It unpacks to `kalshi-data-samples/`, laid out exactly like the paid archive
-(`data/kalshi/{orderbook,trades,index,markets,gaps}/…`). Every file is byte-identical
+(`data/kalshi/{orderbook,trades,index,klines,markets,gaps}/…`). Every file is byte-identical
 to the paid archive's; `manifest.json` gives each file's row count, time range and
 SHA-256, so a sample verifies against a delivered bundle byte for byte.
 
