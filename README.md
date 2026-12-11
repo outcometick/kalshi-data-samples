@@ -29,7 +29,7 @@ market/settlement table and the gaps file.
 | `data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-09.jsonl.gz` | 93,414,854 | order book over WebSocket: snapshot per market, then every delta, unthrottled |
 | `data/kalshi/trades/KXBTC15M/KXBTC15M-kalshi-trades-2026-12-09.jsonl.gz` | 5,744,117 | every trade |
 | `data/kalshi/index/BRTI/BRTI-kalshi-index-2026-12-09.jsonl.gz` | 86,371 | CF Benchmarks BRTI, the index BTC markets settle on |
-| `data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz` | 66,164 | every crypto market live that day, with strike, result and settlement value |
+| `data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz` | 679 | the day's markets of the 15-minute series on sale, with strike, result and settlement value |
 | `data/kalshi/gaps/kalshi-ws-gaps-2026-12-09.jsonl.gz` | 14 | every stretch of a stream not received that day |
 
 一个真实、未改动的 UTC 日（**2026-12-09**）的 BTC 15 分钟系列（`KXBTC15M`）：完整盘口、

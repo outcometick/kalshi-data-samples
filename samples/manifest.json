@@ -32,9 +32,9 @@
     },
     {
       "path": "data/kalshi/markets/kalshi-markets-2026-12-09.jsonl.gz",
-      "rows": 66164,
-      "bytes": 555179,
-      "sha256": "7d3797cec058a2640f9904c0756159e793d2b1a7557484bcabc6034b7c5e0893",
+      "rows": 679,
+      "bytes": 13516,
+      "sha256": "7d1c92c205da1257bf2f229ee2fadcff7fcb62fa273b4269aa2bca45c7212f2c",
       "complete": true,
       "note": "byte-identical to the paid archive file for this day"
     },
@@ -68,8 +68,8 @@
   "bundle": {
     "name": "kalshi-data-samples.tar.gz",
     "topLevelDir": "kalshi-data-samples",
-    "bytes": 1803814208,
-    "sha256": "6423d08ec9b73055840879b87aff0b0cb6a898866830b7315313b7131c8223aa",
+    "bytes": 1805546034,
+    "sha256": "a0db46f25d118611aee1997b68f952cf8fc06fe0eb6b43f5a8c01f153a77e6b4",
     "url": "https://github.com/outcometick/kalshi-data-samples/releases/latest/download/kalshi-data-samples.tar.gz"
   }
 }
